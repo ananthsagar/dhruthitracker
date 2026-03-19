@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dhruthi</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css">
+
+<style>
+
+body{
+    background: linear-gradient(135deg,#e3f2fd,#ffffff);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-box{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    font-weight:bold;
+}
+
+.section-title{
+    margin-top:25px;
+    font-weight:600;
+}
+
+.activity-card{
+    padding:12px;
+    border-radius:8px;
+    background:#f8f9fa;
+    margin-bottom:10px;
+    transition:all 0.3s;
+}
+
+.activity-card:hover{
+    background:#e9f5ff;
+    transform:scale(1.01);
+}
+
+.progress{
+    height:28px;
+    border-radius:15px;
+}
+
+#downloadPdfBtn{
+    width:100%;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container-box">
+
+<h1>Dhruthi's 🥤 Liquid Diet Tracker</h1>
+
+<div class="mb-3">
+<label class="form-label">Select Juice</label>
+<select id="juices" class="form-select"></select>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Select Shot</label>
+<select id="shots" class="form-select"></select>
+</div>
+<div class="mb-3">
+    <label class="form-label">View Activity for Date</label>
+    <div class="input-group">
+        <input type="date" id="historyDate" class="form-control">
+        <button class="btn btn-primary" onclick="loadHistory()">View</button>
+    </div>
+</div>
+<h4 class="section-title">Today's Activities</h4>
+
+<div id="activities"></div>
+
+<div class="mt-4">
+
+<div class="progress">
+<div id="progressBarContainer" class="progress w-100"></div>
+</div>
+
+<div class="text-center mt-2">
+<strong id="progressPercent">0%</strong> Completed
+</div>
+
+</div>
+
+<button id="downloadPdfBtn" class="btn btn-success mt-4">
+Download Daily Report PDF
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
